@@ -1,0 +1,264 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  line-height: 1.6;
+  color: #ece6e6;
+}
+
+
+
+.hero {
+  height: 70vh;
+  background: url(Artboard\ 6.png) center/cover no-repeat;
+  display: flex;
+  flex-direction: column;  
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+
+.hero-content {
+  position: relative;
+  z-index: 2;  
+  color: #fff;
+}
+.hero-logo {
+  width: 500px;     
+  height: auto;
+}
+
+.hero p {
+  font-size: 2rem;
+  margin-top: 0rem;
+  font-weight: bold;
+}
+
+
+.about {
+  padding: 3rem 2rem;
+  display: flex;
+  justify-content: center;
+}
+
+.about-card {
+  background: #d0445a;
+  color: white;
+  padding: 2rem;
+  border-radius: 20px;
+  display: flex;
+  max-width: 1000px;
+  gap: 1.5rem;
+  
+}
+
+.about-logo {
+  width: 200px;       
+  height: auto;
+  margin-bottom: 1rem; 
+} 
+
+.about-text h2 {
+  margin-bottom: 1rem;
+}
+
+
+.projects {
+  background: #ffce46;   
+  padding: 4rem 0;       
+  text-align: center;
+  position: relative;   
+}
+
+.projects-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 2rem;       
+}
+
+.projects-title {
+  display: inline-block;
+  background: #ffffff;   
+  color: #ffce46;
+  padding: 0.5rem 1.5rem;
+  border-radius: 50px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  margin-bottom: 2rem;
+  font-weight: 600;
+  position: relative;
+  z-index: 10;
+}
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+
+.project {
+  position: relative;        
+  background: #fff;          
+  border-radius: 50px;       
+  overflow: hidden;          
+  height: 300px;             
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1); 
+}
+
+.project img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;         
+  display: block;
+  transition: transform 0.4s ease;  
+}
+
+
+.project-overlay {
+  position: absolute;
+  bottom: 0;                 
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6); 
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 1rem;
+
+  transform: translateY(100%);  
+  transition: transform 0.4s ease;
+}
+
+
+.project-overlay h3,
+.project-overlay p {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.3s ease 0.2s, transform 0.3s ease 0.2s; 
+}
+
+
+.project:hover img {
+  transform: scale(1.05); 
+}
+
+.project:hover .project-overlay {
+  transform: translateY(0);
+}
+
+.project:hover .project-overlay h3,
+.project:hover .project-overlay p {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+
+.skills {
+  padding: 10rem 1rem;
+  text-align: center;
+  color:#074717
+}
+
+.skills h2 {
+  background: #4caf50;
+  color: white;
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  border-radius: 25px;
+  margin-bottom: 2rem;
+}
+
+.skills-grid {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.skill {
+  text-align: center;
+  font-size: 2rem;
+}
+
+.skill p {
+  margin-top: 0.5rem;
+  font-size: 1rem;
+}
+
+
+.achievements {
+  padding: 4rem 2rem;
+  margin-bottom: 8rem; 
+}
+
+.achievements-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  border-radius: 20px;      
+  overflow: hidden;           
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  position: relative;
+}
+
+.achievements-bg {
+  background: url("dtiys\ dio\ 2.png") center/cover no-repeat;
+  height: 400px;              
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+.achievements-bg::after {
+  content: "";
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(207, 66, 87, 0.274); 
+  z-index: 1;
+}
+
+.achievements-overlay {
+  position: relative;
+  z-index: 2;   
+  color: #fff;
+  text-align: relative;
+  padding: 2rem;
+}
+
+.achievements-overlay h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.achievements-overlay ul {
+  max-width: 500px;
+  margin: 0 auto;
+  font-size: 1rem;
+  line-height: 2;
+}
+
+.footer {
+  text-align: center;
+  background-color: #d0445a;
+}
+
+.footer-img {
+  width: 60%;     
+  height: auto;     
+  display: center;   
+
+}
